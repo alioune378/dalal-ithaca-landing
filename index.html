@@ -288,8 +288,8 @@ button.day[aria-pressed="true"]{background:#061F3D;color:#fff;border-color:#061F
 
 <script>
 (function(){
-  // Availability: weekday evenings and Saturday mornings, starting tomorrow, for the next 21 days. Edit here.
-  var WEEKDAY=['5:30 pm','6:15 pm','7:00 pm'], SATURDAY=['9:30 am','10:30 am','11:30 am'], DAYS_AHEAD=21;
+  // Availability: Monday to Friday every 30 minutes from 10:00 am (last start 4:30 pm) plus early evening, Saturday mornings, starting tomorrow, for the next 21 days. Edit here.
+  var WEEKDAY=['10:00 am','10:30 am','11:00 am','11:30 am','12:00 pm','12:30 pm','1:00 pm','1:30 pm','2:00 pm','2:30 pm','3:00 pm','3:30 pm','4:00 pm','4:30 pm','5:30 pm','6:15 pm','7:00 pm'], SATURDAY=['9:30 am','10:30 am','11:30 am'], DAYS_AHEAD=21;
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
   var WD=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
   var today=new Date(); today.setHours(0,0,0,0);
